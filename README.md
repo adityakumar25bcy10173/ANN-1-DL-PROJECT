@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/aditya25bcy10173-a11y/ANN-1-DL-PROJECT"><img src="https://img.shields.io/github/stars/aditya25bcy10173-a11y/ANN-1-DL-PROJECT?style=for-the-badge&logo=github&label=STARS&color=F59E0B" alt="GitHub stars"></a>
-  <a href="https://github.com/aditya25bcy10173-a11y/ANN-1-DL-PROJECT/fork"><img src="https://img.shields.io/github/forks/aditya25bcy10173-a11y/ANN-1-DL-PROJECT?style=for-the-badge&logo=github&color=0EA5E9" alt="GitHub forks"></a>
-  <a href="https://github.com/aditya25bcy10173-a11y/ANN-1-DL-PROJECT/issues"><img src="https://img.shields.io/github/issues/aditya25bcy10173-a11y/ANN-1-DL-PROJECT?style=for-the-badge&color=8B5CF6" alt="Open issues"></a>
+  <a href="https://github.com/adityakumar25bcy10173/ANN-1-DL-PROJECT"><img src="https://img.shields.io/github/stars/adityakumar25bcy10173/ANN-1-DL-PROJECT?style=for-the-badge&logo=github&label=STARS&color=F59E0B" alt="GitHub stars"></a>
+  <a href="https://github.com/adityakumar25bcy10173/ANN-1-DL-PROJECT/fork"><img src="https://img.shields.io/github/forks/adityakumar25bcy10173/ANN-1-DL-PROJECT?style=for-the-badge&logo=github&color=0EA5E9" alt="GitHub forks"></a>
+  <a href="https://github.com/adityakumar25bcy10173/ANN-1-DL-PROJECT/issues"><img src="https://img.shields.io/github/issues/adityakumar25bcy10173/ANN-1-DL-PROJECT?style=for-the-badge&color=8B5CF6" alt="Open issues"></a>
 </p>
 
 
@@ -66,7 +66,7 @@ The notebook expects an `iris.csv` file with a `Species` column and an `Id` colu
 ## Run locally
 
 ```bash
-git clone https://github.com/aditya25bcy10173-a11y/ANN-1-DL-PROJECT.git
+git clone https://github.com/adityakumar25bcy10173/ANN-1-DL-PROJECT.git
 cd ANN-1-DL-PROJECT
 python -m venv .venv
 ```
